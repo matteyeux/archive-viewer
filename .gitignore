@@ -41,3 +41,10 @@ Package.resolved
 Pods/
 Carthage/Build/
 Carthage/Checkouts/
+
+*.zip
+*.aea
+*.dmg
+*.pkg
+*.deb
+*.ipsw
