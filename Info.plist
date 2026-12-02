@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	Merged with the generated Info.plist (GENERATE_INFOPLIST_FILE = YES).
+	Registers Archive Viewer as an alternate viewer so it shows up in Finder's
+	"Open With" menu without taking over any file type's default app.
+	Formats are detected from content (a UDIF .dmg only by its trailer, .aea/.im4p/.ipsw
+	have no system types), so any file is accepted, plus bundle-style packages (folders).
+	-->
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Archive</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.data</string>
+				<string>com.apple.package</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
